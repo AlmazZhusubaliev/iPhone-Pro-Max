@@ -1,0 +1,121 @@
+h1{
+    font-size: 105px;
+    text-align: center;
+    color: white;
+}
+.wow{
+    height: 72px;
+    background-color: rgb(70, 70, 70);
+}
+.apple{
+    margin-left: 725px;
+    top: 24px;
+    width: 70px;
+    height: 46px;
+    margin-top: 9px;
+}
+body{
+    background-color: rgb(26, 26, 26);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+a{
+    color: blue;
+    align-items: center;
+    font-size: 45px;
+    margin-left: 630px;
+}
+.pc{
+    width: 1520px;
+}
+.first{
+    color: white;
+    font-size: 25px;
+}
+.odin{
+    margin: auto;
+    text-align: left;
+    width: 55%;
+}
+.second{
+    color: white;
+    font-size: 80px;
+}
+.third{
+    color: white;
+    font-size: 20px;
+}
+.dva{
+    margin-left: 340px;
+    text-align: left;
+    width: 55%;
+}
+.stream{
+    margin-left: 90px;
+}
+.show{
+    margin-left: 110px;
+}
+.speed{
+    margin-left: 95px;
+}
+.info{
+    margin-left: 95px;
+    text-align: left;
+}
+.klass{
+    width: 240px;
+    height: 5px;
+    background-color: #edbb99;
+    margin-left: 340px;
+}
+.glass{
+    width: 240px;
+    height: 5px;
+    background-color: #edbb99;
+    margin-left: 65px;
+}
+.brass{
+    width: 240px;
+    height: 5px;
+    background-color: #edbb99;
+    margin-left: 57px;
+}
+.earth{
+    height: 400px;
+    background-color: rgb(70, 70, 70);
+}
+.logotip{
+    width: 50px;
+    height: 50px;
+    margin-left: 635px;
+    margin-top: 100px;
+}
+.logotipe{
+    width: 50px;
+    height: 50px;
+    margin-left: 50px;
+    margin-top: 100px;
+}
+.logotipt{
+    width: 50px;
+    height: 50px;
+    margin-left: 50px;
+    margin-top: 100px;
+}
+.text{
+    color: rgb(170, 170, 170);
+    text-align: center;
+    margin-top: 70px;
+    font-size: 20px;
+}
+.slovo{
+    color: rgb(170, 170, 170);
+    text-align: center;
+    margin-top: 40px;
+    font-size: 20px;
+    width: 950px;
+    margin-left: 275px;
+}
+.sini{
+    color: rgb(63, 212, 254);
+}
